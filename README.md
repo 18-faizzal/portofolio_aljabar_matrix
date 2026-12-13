@@ -1,6 +1,6 @@
 # Analisis Keseimbangan Debit pada Jaringan Pipa Penyaluran Minyak Bumi Menggunakan Aljabar Matriks
 
-Dashboard Streamlit untuk Portofolio Aljabar Matriks (Semester Gasal 2026/2027).
+
 Matriks utama:
 
 ```
