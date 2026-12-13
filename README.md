@@ -26,15 +26,9 @@ Solusi: x = (300, 200, 180, 20).
 | 6 | Transformasi linier: kernel, range, rank + nullity |
 | 7 | LU, pivot nol, SVD, pseudoinvers, sparsitas |
 
-Catatan: matriks A di atas berpangkat penuh (det = −2,5), sehingga ruang null-nya {0}.
-Agar konsep ruang null / relasi kolom / norma minimum bisa diamati, tersedia **varian pembanding**
-(baris 1–3 saja, tanpa baris rasio) di sidebar.
 
 
 
 
 
-- `app.py` — tampilan dashboard (9 tab).
-- `utils.py` — hitungan eksak dengan pecahan (`fractions.Fraction`): Gauss–Jordan, ruang null,
-  Gram–Schmidt, persamaan normal, LU, polinom karakteristik. NumPy/SciPy dipakai untuk pemeriksaan,
-  SVD, dan nilai eigen kompleks.
+
